@@ -2,35 +2,35 @@ Parallele Threads werden in Python am besten mit threading gelöst. Das heisst, 
 
 **Bsp.-Script**
 
-> import threading
-> import time
+    import threading
+    import time
 
-> class count(threading.Thread):
->     zaehler = 0
->     print "Ich beginne zu zaehlen"
->     def run(self):
->         while self.zaehler <= 1000:
->             self.zaehler = self.zaehler + self.schritt
->             print "Aktuelle Zahl: " + str(self.zaehler)
->             time.sleep(1)
-
-
-> A = count()
-> B = count()
-
-> A.schritt = 30
-> B.schritt = 50
-
-> meine_threads = []
+    class count(threading.Thread):
+        zaehler = 0
+        print "Ich beginne zu zaehlen"
+        def run(self):
+            while self.zaehler <= 1000:
+                self.zaehler = self.zaehler + self.schritt
+                print "Aktuelle Zahl: " + str(self.zaehler)
+                time.sleep(1)
 
 
-> A.start()
-> meine_threads.append(A) # append fuegt ein Element in Liste an, hier also die Instanz
+    A = count()
+    B = count()
 
-> B.start()
-> meine_threads.append(B)
+    A.schritt = 30
+    B.schritt = 50
 
-> for t in meine_threads:
->     t.join() # hier wird also fuer jedes Listenelement das Join-Kommando gesetzt, also wird hier solange gewartet, bis alle threads fertig sind
+    meine_threads = []
 
-> print "Alles fertig!"
+
+    A.start()
+    meine_threads.append(A) # append fuegt ein Element in Liste an, hier also die Instanz
+
+    B.start()
+    meine_threads.append(B)
+
+    for t in meine_threads:
+        t.join() # hier wird also fuer jedes Listenelement das Join-Kommando gesetzt, also wird hier solange gewartet, bis alle threads fertig sind
+
+    print "Alles fertig!"
