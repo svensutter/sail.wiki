@@ -1,9 +1,6 @@
 Parallele Threads werden in Python am besten mit threading gelöst. Das heisst, wir erstellen ein Objekt, dass von threading.Thread erbt und überschreiben dort die run-Methode. Um das Programm dann solange anzuhalten, bis alle Threads fertig sind, wird die join-Methode für jede Instanz aktiviert.
 
-Hier ein Bsp.-Script:
-
-# Uebung zu parallelen Threads
-
+# Bsp.-Script:
 import threading
 import time
 
