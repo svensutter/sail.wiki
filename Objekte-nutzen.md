@@ -1,6 +1,6 @@
 * Objekte zuerst definieren (Klasse)
 * Dann können 1 oder mehrere Instanzen davon erstellt werden
-* Ein Objekt enthält Attribute und Methoden (quasi Funktionen)
+* Ein Objekt enthält Attribute (quasi Variablen) und Methoden (quasi Funktionen)
 * Wichtig: mit Objekten kann dann auch das (bessere) Multithreading umgesetzt werden
 
 Attribute werden der Instanz eig. gleich wie bei einer Variable übergeben, ohne dass diese zuvor in der Klasse definiert werden müssten.
