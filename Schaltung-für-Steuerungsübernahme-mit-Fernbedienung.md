@@ -9,6 +9,6 @@ Damit schaltet der Transistor einen Stromkreis (z. B. gespeist durch Powerbank),
 
 Der OR-Baustein schaltet dann entweder die beiden Steuerleitungen zwischen Raspberry und Servos durch, oder die vom Empfänger. Fazit: Immer wenn der Segelsteuerknüppel nicht in 0-Stellung ist, kann mit Fernbedienung gearbeitet werden, sonst übernimmt Raspberry.
 
-Evtl. ist ein Baustein zu finden, der bereits alle in der Lage ist, um 4 Verbindungen zu schalten, sonst müsste man einfach mit mehreren Bausteinen arbeiten. Bezugsquellen: Conrad oder Distrelec.
+Evtl. ist ein Baustein zu finden, der bereits alleine in der Lage ist, um 4 Verbindungen zu schalten, sonst müsste man einfach mit mehreren Bausteinen arbeiten. Bezugsquellen: Conrad oder Distrelec.
 
 Alternativ könnte mit Relais (Öffner, Schliesser) gearbeitet werden, ist aber elektronisch nicht nötig.
