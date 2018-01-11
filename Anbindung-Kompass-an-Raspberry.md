@@ -4,7 +4,7 @@ Kabel verbinden
 - „3V3“ an 3V (Pin 1)
 - „GND“ an Ground (Pin 9)
 - „SDA“ an GPIO02 (Pin 3, SDA1, i2c)
-- „SCL“ an GPIO04 (Pin 7, SCL1, i2c)
+- „SCL“ an GPIO04 (Pin 5, SCL1, i2c)
 
 Über grafische Shell-Config („sudo raspi-config“) i2c aktivieren.
 
