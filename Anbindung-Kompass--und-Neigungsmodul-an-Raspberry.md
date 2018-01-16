@@ -11,4 +11,9 @@ Kabel verbinden
 Test der Verbindung: i2cdetect -y 1 (in shell)
 Sollte „1e“ ausgeben in grosser Tabelle.
 
-So wie wir das verstanden haben, könnte jetzt mit dem Modul smbus von Python gearbeitet werden, früher scheint dazu ein externen Modul notwendig gewesen zu sein (quick2wire). Unser Testpythonscript aus dem Internet hat aber noch nicht vernünftige Werte ausgegeben - aber Werte!
+2. Zusätzliche Schritte für Neigungssensor:
+Kabel: Parallel verbunden zu Kompass
+Ergänzung in etc/modules: i2c-bcm2708 (auf eigene Zeile)
+
+Test der Verbindung: i2cdetect -y 1 (in shell)
+nun erscheinen 2 Werte
