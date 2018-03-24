@@ -8,12 +8,14 @@ Gnd to Pin 6, which is Gnd
 _!! TX kommt also auf den RX des Raspi; und RX kommt auf den TX vom Raspi_
 _Hintergrund: Empfänger an Sender und umgekehrt!_
 
+
 **Serielle Schnittstelle aktivieren**
 
 über "sudo raspi-config"
 dort unter Interfaces: Verbindung der seriellen Schnittstelle auf Konsole
 deaktivieren, aber Schnittstelle grundsätzlich aktivieren.
 REBOOT
+
 
 **Verbindung testen**
 
