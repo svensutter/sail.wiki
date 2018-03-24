@@ -1,9 +1,9 @@
 **anschliessen**
 
-VCC to Pin 1, which is 3.3v
-TX to Pin 10, which is RX (GPIO15)
-RX to Pin 8, Which is TX (GPIO14)
-Gnd to Pin 6, which is Gnd
+* VCC to Pin 1, which is 3.3v
+* TX to Pin 10, which is RX (GPIO15)
+* RX to Pin 8, Which is TX (GPIO14)
+* Gnd to Pin 6, which is Gnd
 
 _!! TX kommt also auf den RX des Raspi; und RX kommt auf den TX vom Raspi_
 _Hintergrund: Empfänger an Sender und umgekehrt!_
