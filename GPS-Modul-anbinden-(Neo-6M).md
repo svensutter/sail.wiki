@@ -11,16 +11,22 @@ _Hintergrund: Empfänger an Sender und umgekehrt!_
 
 **Serielle Schnittstelle aktivieren**
 
-über "sudo raspi-config"
-dort unter Interfaces: Verbindung der seriellen Schnittstelle auf Konsole
-deaktivieren, aber Schnittstelle grundsätzlich aktivieren.
-REBOOT
+* über "sudo raspi-config"
+* dort unter Interfaces: Verbindung der seriellen Schnittstelle auf Konsole
+* deaktivieren, aber Schnittstelle grundsätzlich aktivieren.
+* REBOOT
 
 
 **Verbindung testen**
 
-Die serielle Schnittstelle ist nun via /dev/serial0 erreichbar.
-Der Datenstrom an dieser Schnittstelle kann verfolgt werden: sudo cat /dev/serial0
-  nur wenn hier ein Output kommt, steht die Verbindung
-GPSD-Dienst starten: sudo gpsd /dev/serial0 -F /var/run/gpsd.sock
-GPS-Daten anzeigen: cgps -s
+* Die serielle Schnittstelle ist nun via /dev/serial0 erreichbar.
+* Der Datenstrom an dieser Schnittstelle kann verfolgt werden: sudo cat /dev/serial0
+*   nur wenn hier ein Output kommt, steht die Verbindung
+* GPSD-Dienst starten: sudo gpsd /dev/serial0 -F /var/run/gpsd.sock
+* GPS-Daten anzeigen: cgps -s
+
+
+**GPS bei Systemstart automatisch starten**
+* Ziel: GPS-Fix wird bereits ab Systemstart gesucht
+* sudo vi /etc/rc.local
+* Zeile hinzufügen: sudo gpsd /dev/serial0 -F /var/run/gpsd.sock
