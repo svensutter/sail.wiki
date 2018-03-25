@@ -29,4 +29,4 @@ _Hintergrund: Empfänger an Sender und umgekehrt!_
 **GPS bei Systemstart automatisch starten**
 * Ziel: GPS-Fix wird bereits ab Systemstart gesucht
 * sudo vi /etc/rc.local
-* Zeile hinzufügen: sudo gpsd /dev/serial0 -F /var/run/gpsd.sock
+* Zeile hinzufügen: gpsd /dev/serial0 -F /var/run/gpsd.sock ("sudo" wird nicht benötigt, da in diesem Skript alle Befehle per root ausgeführt werden)
