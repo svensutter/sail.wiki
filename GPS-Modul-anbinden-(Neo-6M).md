@@ -30,3 +30,9 @@ _Hintergrund: Empfänger an Sender und umgekehrt!_
 * Ziel: GPS-Fix wird bereits ab Systemstart gesucht
 * sudo vi /etc/rc.local
 * Zeile hinzufügen: gpsd /dev/serial0 -F /var/run/gpsd.sock ("sudo" wird nicht benötigt, da in diesem Skript alle Befehle per root ausgeführt werden)
+
+
+**Python GPSD-Modul installieren**
+* sudo pip3 install gpsd-py3
+* Webseite zum Modul: https://pypi.python.org/pypi/gpsd-py3/0.2.0
+* Sample Code: https://github.com/MartijnBraam/gpsd-py3/blob/master/DOCS.md
