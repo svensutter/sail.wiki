@@ -1,7 +1,7 @@
 **SPI einrichten**
 1. sudo raspi-config
-2. 5) Interface Options
-3. P4) SPI aktivieren
+2. Interface Options
+3. SPI aktivieren
 
 **AD-Wandler anschliessen (MPC3008)**
 * Aufbau mit 5V, da Winkelaufnehmer mit 5V läuft
