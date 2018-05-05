@@ -5,3 +5,4 @@ Seekarten werden als Textfiles abgelegt unter /lakemaps/seename.txt
 * Falls es innerhalb dieses Polygons nicht fahrbare Bereiche gibt (z. B. Floss), wird dazu ein oder mehrere neue Polygone aufgelistet, die jeweils mit "Exclude" eingeleitet werden, dann kommt eine Bezeichnung und dann ein Doppelpunkt, also z. B.: "Exclude Insel:"
 * Sollte es keine Excludes geben, einfach weglassen.
 * Bojen werden genau gleich eingeleitet wie die Excludes, einfach mit "Buoy".
+* Auch da: Wenn es keine Bojen braucht, einfach weglassen.
