@@ -8,10 +8,10 @@
 * VDD und VREF an 5V vom Raspi
 * AGND und DGND auf Ground vom Raspi
 * SPI-Schnittstelle verbinden:
-- AD-Pin 10 (CS) auf GPIO 24 (CE0)
-- AD-Pin 11 (DIN) auf GPIO 19 (MOSI)
-- AD-Pin 12 (DOUT) auf GPIO 21 (MISO)
-- AD-Pin 13 (CLK) auf GPIO 23 (SCLK)
+- AD-Pin 10 (CS) auf GPIO 8 (CE0)
+- AD-Pin 11 (DIN) auf GPIO 10 (MOSI)
+- AD-Pin 12 (DOUT) auf GPIO 9 (MISO)
+- AD-Pin 13 (CLK) auf GPIO 11 (SCLK)
 
 **Winkelaufnehmer an AD-Wandler anschliessen**
 * Rotes Kabel an Spannung (5V)
